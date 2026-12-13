@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Mô phỏng Định lí Giới hạn Trung tâm">
+  <title>Mô phỏng Định lí Giới hạn Trung tâm</title>
+  <link rel="stylesheet" href="{{ url_for('static', path='/css/style.css') }}">
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <nav class="topbar" aria-label="Thông tin trang">
+        <span class="brand">CLT LAB</span>
+        <span class="status"><span class="status-dot"></span> Mô phỏng trực quan</span>
+      </nav>
+      <div class="hero-copy">
+        <p class="eyebrow">Xác suất &amp; thống kê</p>
+        <h1>Định lí Giới hạn Trung tâm</h1>
+        <p class="hero-description">Quan sát histogram của trung bình mẫu trở nên gần dạng chuông khi kích thước mẫu tăng.</p>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="grid">
+      <section class="card video-card">
+        <div class="card-heading">
+          <div>
+            <p class="section-label">Minh họa</p>
+            <h2>Video mô phỏng</h2>
+          </div>
+          <span class="tag">n = 1 → 50</span>
+        </div>
+        <div class="video-frame">
+          <video controls playsinline preload="metadata"
+                 aria-label="Video mô phỏng Định lí Giới hạn Trung tâm">
+            <source
+              src="{{ url_for('static', path='/video/clt_simulation.mp4') }}"
+              type="video/mp4">
+            Trình duyệt của bạn không hỗ trợ video HTML5.
+          </video>
+        </div>
+      </section>
+
+      <aside class="card insight-card">
+        <p class="section-label">Ghi nhớ</p>
+        <h2>Cách quan sát</h2>
+        <ol class="steps">
+          <li><span>01</span><p>So sánh các kích thước mẫu <strong>n</strong>.</p></li>
+          <li><span>02</span><p>Quan sát histogram của trung bình mẫu.</p></li>
+          <li><span>03</span><p>Đánh giá xu hướng tiến về dạng chuông.</p></li>
+        </ol>
+        <div class="formula" aria-label="Công thức chuẩn hóa trung bình mẫu">
+          <span>Z<sub>n</sub></span>
+          <b>=</b>
+          <span>X̄<sub>n</sub> − μ<br><small>σ / √n</small></span>
+        </div>
+      </aside>
+    </div>
+  </main>
+</body>
+</html>
